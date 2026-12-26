@@ -134,3 +134,4 @@ h1,#home .lead,.role{margin-left:auto;margin-right:auto}
 .skills{grid-template-columns:minmax(0,1fr);gap:2px}
 .skills dd{margin-bottom:12px}
 }
+.banner{grid-column:1/-1;width:100%;height:auto;border-radius:20px}
